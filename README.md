@@ -1,6 +1,6 @@
 # ♟️ Registro Automático de Partidas de Xadrez com ESP32-CAM
 
-Sistema embarcado e de visão computacional de baixo custo para digitalização de partidas de xadrez em formato PGN, desenvolvido como projeto de extensão (**AEX4**) no curso de **Engenharia de Controle e Automação** do **IFSP — Câmpus Hortolândia**.
+Sistema embarcado e de visão computacional de baixo custo para digitalização de partidas de xadrez em formato PGN, desenvolvido como projeto de extensão  no curso de **Engenharia de Controle e Automação** do **IFSP — Câmpus Hortolândia**.
 
 Este projeto substitui os 64 sensores magnéticos/RFID por **um único sensor óptico (ESP32-CAM + base MB)** acoplado a um braço articulado e processado em Python (`OpenCV` + `python-chess`).
 
