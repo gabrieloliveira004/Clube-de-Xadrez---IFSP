@@ -19,7 +19,7 @@
 <section id="sobre">
   <h2>Sobre o projeto</h2>
   <h3>Descrição</h3>
-  <p>O projeto consiste na criação de um sistema automatizado de baixo custo (~R$ 110) capaz de acompanhar uma partida física de xadrez em tempo real, identificar os lances realizados e exportar a súmula oficial no padrão digital <strong>PGN (Portable Game Notation)</strong>. A motivação surgiu da necessidade observada em torneios escolares, universitários e eventos internos do campus, nos quais o preenchimento manual de súmulas em papel gera erros de anotação, distrai os jogadores e impede a revisão digital posterior das partidas, enquanto tabuleiros eletrônicos comerciais (como os modelos DGT, que exigem 64 sensores magnéticos/RFID individuais) custam entre R$ 4.000 e R$ 8.000.</p>
+  <p>O projeto consiste na criação de um sistema automatizado de baixo custo ,em torno de R$ 110, capaz de acompanhar uma partida física de xadrez em tempo real, identificar os lances realizados e exportar a súmula oficial no padrão digital <strong>PGN (Portable Game Notation)</strong>. A motivação surgiu da necessidade observada em torneios escolares, universitários e eventos internos do campus, nos quais o preenchimento manual de súmulas em papel gera erros de anotação, distrai os jogadores e impede a revisão digital posterior das partidas, enquanto tabuleiros eletrônicos comerciais (como os modelos DGT, que exigem 64 sensores magnéticos/RFID individuais) custam entre R$ 4.000 e R$ 8.000.</p>
   
   <h3>Objetivos e justificativa</h3>
   <p>O objetivo principal é substituir os 64 sensores físicos caros por um único sensor óptico (módulo ESP32-CAM com base ESP32-CAM-MB) acoplado a um suporte articulado com morsa e processado em Python com OpenCV e <code>python-chess</code>. Socialmente, a ação democratiza o acesso a ferramentas de treinamento e arbitragem digital para projetos esportivos, escolas públicas e torneios comunitários, além de promover a divulgação científica aplicada da Engenharia de Controle e Automação por meio de um problema lúdico e acessível.</p>
@@ -46,7 +46,7 @@
       <tbody>
         <tr>
           <td>2026/2</td>
-          <td>Prototipagem completa com ESP32-CAM-MB e braço articulado, desenvolvimento do software em Python/OpenCV, validação de partida completa (26 lances até xeque-mate) e demonstração a alunos, docentes e visitantes externos no pátio do campus.</td>
+          <td>Prototipagem completa com ESP32-CAM-MB e braço articulado, desenvolvimento do software em Python/OpenCV, validação de partida completa  até o xeque-mate e demonstração a alunos, docentes e visitantes externos no pátio do campus.</td>
           <td><a href="#edicao-2026-2">Consultar edição</a></td>
         </tr>
       </tbody>
@@ -61,22 +61,21 @@
   <article class="edition" id="edicao-2026-2">
     <h3>Edição 2026/2</h3>
     <p><strong>Data ou período:</strong> 20 de agosto a 05 de dezembro de 2026<br>
-    <strong>Local:</strong> Laboratórios e Pátio de Convivência do IFSP · Câmpus Hortolândia</p>
+    <strong>Local:</strong> Auditório e Pátio de Convivência do IFSP · Câmpus Hortolândia</p>
 
     <h4>Equipe executora e parceiros</h4>
-    <p><strong>Executor:</strong> Gabriel Fernando Alves de Oliveira (Graduando em Engenharia de Controle e Automação — 8º Semestre).<br>
-    <strong>Orientação e Apoio Docente:</strong> Prof. Renato (Orientador de Extensão), Prof. Leonardo Baruffaldi (Docente AEX4) e Prof. Augusto Selke (Avaliação e feedback técnico).<br>
-    <strong>Parceria Interna:</strong> Bolsista do projeto de xadrez (Ensino Médio Integrado — IFSP Hortolândia).</p>
+    <p><strong>Executor:</strong> Gabriel Fernando Alves de Oliveira (Engenharia de Controle e Automação — 8º Semestre).<br>
+    <strong>Orientação e Apoio Docente:</strong> Prof. Renato (Orientador do projeto), Prof. Leonardo Baruffaldi (Docente AEX4) e Prof. Augusto Selke (Avaliação e feedback técnico).<br>
 
     <h4>Atividades realizadas</h4>
-    <p>O trabalho iniciou-se com testes de bancada utilizando um Arduino Uno como interface serial para o ESP32-CAM, evoluindo para a adoção da placa base ESP32-CAM-MB e de um braço articulado de microfone com morsa para garantir estabilidade geométrica. Em seguida, desenvolveu-se a aplicação em Python que realiza a transformação de homografia em 4 pontos, trava o controle automático de exposição/ganho (AEC/AGC) para evitar interferências da sombra da mão e cruza a energia visual das 64 casas com os lances legais da biblioteca <code>python-chess</code>. Na etapa de extensão em campo, o sistema foi levado ao pátio do IFSP Hortolândia para demonstração técnica e partidas reais com alunos, professores e participantes externos de um torneio realizado no campus.</p>
+    <p>O trabalho iniciou-se com testes de bancada utilizando um Arduino Uno como interface serial para o ESP32-CAM, evoluindo para a adoção da placa base ESP32-CAM-MB e de um braço articulado de microfone com morsa para garantir estabilidade geométrica. Em seguida, desenvolveu-se a aplicação em Python que realiza a transformação de homografia em 4 pontos, trava o controle automático de exposição/ganho (AEC/AGC) para evitar interferências da sombra da mão e cruza a energia visual das 64 casas com os lances legais da biblioteca <code>python-chess</code>. Na etapa de extensão em campo, o sistema foi levado ao pátio do IFSP Hortolândia para demonstração técnica e partidas reais com alunos, professores e posteriormente para atletas externos no dia do Festival Interescolar de Xadrez, em sua primeira inauguração no dia 05/dezembro/2026.</p>
 
     <h4>Público alcançado</h4>
     <div class="grid">
       <div class="card"><span class="metric">5</span>Participantes externos</div>
       <div class="card"><span class="metric">6</span>Participantes internos (alunos e docentes)</div>
     </div>
-    <p>Os dados foram contabilizados presencialmente durante as sessões de teste e demonstração no pátio do campus: o público externo foi composto por 5 visitantes que compareceram ao torneio realizado no dia (3 jogadores, 1 professor visitante e 1 pai de atleta), enquanto o público interno contou com 1 aluno bolsista do projeto de xadrez (Ensino Médio Integrado), 3 estudantes da graduação e 2 docentes do IFSP Hortolândia.</p>
+    <p>Os dados foram contabilizados presencialmente durante as sessões de teste e demonstração no pátio do campus: o público externo foi composto por 5 visitantes que compareceram ao torneio realizado no dia (3 jogadores, 1 professor visitante e 1 pai de atleta e 1 atleta), enquanto o público interno contou com 1 aluno bolsista do projeto de xadrez do Ensino Médio Integrado, 3 estudantes da graduação e 2 docentes do IFSP Hortolândia.</p>
 
     <h4>Registro fotográfico</h4>
     <div class="gallery">
@@ -132,7 +131,7 @@
     <p>Na etapa de hardware, o uso inicial de um Arduino Uno como conversor USB-Serial causou quedas de tensão (<em>brownout</em>) ao acionar o Wi-Fi do ESP32-CAM, problema solucionado com a base dedicada ESP32-CAM-MB. No processamento de imagem, variações automáticas de brilho do sensor quando a mão entrava no quadro geravam "lances fantasmas" nas bordas (<code>a3</code> e <code>h4</code>), exigindo o travamento via software do controle automático de exposição/ganho. Em campo, a autenticação corporativa da rede Wi-Fi do campus (WPA2-Enterprise) impediu a conexão direta do microcontrolador, contornada pela criação de uma sub-rede local dedicada.</p>
 
     <h4>Recomendações para a próxima edição</h4>
-    <p>Para futuras equipes que derem continuidade ao projeto, recomenda-se: (1) acoplar um relógio de xadrez físico diretamente às portas GPIO do ESP32 para atuar como gatilho (<em>trigger</em>) instantâneo de captura, reduzindo a latência de 3–5 segundos para menos de 0,5 segundo; (2) projetar uma peça impressa em 3D para integrar uma célula de bateria 18650 (com módulo TP4056 e elevador 5V) diretamente no suporte da câmera; e (3) testar iluminação difusa dedicada no topo do braço articulado para eliminar sombras em ambientes externos.</p>
+    <p>Para futuras equipes que derem continuidade ao projeto, recomenda-se: (1) acoplar um relógio de xadrez físico diretamente às portas GPIO do ESP32 para atuar como um trigger instantâneo de captura, reduzindo a latência de 3–5 segundos para menos de 0,5 segundo; (2) projetar uma peça impressa em 3D para integrar uma célula de bateria 5V diretamente no suporte da câmera; e (3) testar iluminação difusa dedicada no topo do braço articulado para eliminar sombras em ambientes externos.</p>
 
     <h4>Relatório resumido e documentação da edição</h4>
     <ul>
